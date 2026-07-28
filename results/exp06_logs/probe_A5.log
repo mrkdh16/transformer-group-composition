@@ -1,0 +1,6 @@
+
+=== A5 (n=60), k=3: 108000 tuples, 86400 train (80%) / 21600 test | pos=onehot d_model=63 d_mlp=252 seed=0 | non-abelian, 5 classes, order-blind ceiling 54.17% ===
+  step      0  train 4.1055/ 1.71%   test 4.1069/ 1.56%   (  0.3s)
+  step   5000  train 4.0886/ 1.73%   test 4.1116/ 1.56%   (222.2s)
+  step  10000  train 4.0803/ 2.34%   test 4.1269/ 1.19%   (444.3s)
+  step  15000  train 4.0754/ 2.44%   test 4.1369/ 1.19%   (666.1s)

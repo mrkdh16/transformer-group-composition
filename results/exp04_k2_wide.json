@@ -1,0 +1,212 @@
+[
+  {
+    "group": "C7",
+    "n": 7,
+    "k": 2,
+    "seed": 0,
+    "final_train_loss": 1.3326957741810475e-05,
+    "final_test_loss": 0.0007650003535673022,
+    "final_train_acc": 1.0,
+    "final_test_acc": 1.0,
+    "best_test_acc": 1.0,
+    "steps_run": 600,
+    "wall_time_s": 4.6483025550842285,
+    "n_params": 199040,
+    "n_emb_freq_classes": 3,
+    "emb_key_power": 0.9999999999999993,
+    "n_freq_clusters": 3,
+    "cluster_sizes": {
+      "2": 259,
+      "1": 202,
+      "3": 51
+    },
+    "n_live_neurons": 512,
+    "preact_concentration_mean": 0.8664262350921562,
+    "slot_frequency_consistency": 0.96875,
+    "post_alignment_mean": 0.10913196809271833,
+    "logit_composition_power": 0.9136929092615166,
+    "logit_composition_chance": 0.01749271137026239,
+    "attention": {
+      "mean_pattern_per_head": [
+        [
+          0.5344152450561523,
+          0.46558520197868347
+        ],
+        [
+          0.5231221318244934,
+          0.4768781363964081
+        ],
+        [
+          0.5294774770736694,
+          0.4705217778682709
+        ],
+        [
+          0.5294626951217651,
+          0.4705374836921692
+        ]
+      ],
+      "std_pattern_per_head": [
+        [
+          0.04946327582001686,
+          0.04946336895227432
+        ],
+        [
+          0.025234010070562363,
+          0.025233980268239975
+        ],
+        [
+          0.023338481783866882,
+          0.023338478058576584
+        ],
+        [
+          0.025579577311873436,
+          0.02557956986129284
+        ]
+      ],
+      "max_abs_dev_from_uniform": 0.034415245056152344,
+      "mean_input_dependence": 0.03090384230017662
+    },
+    "acc_uniform_attn": 1.0,
+    "acc_attn_deleted": 0.0
+  },
+  {
+    "group": "C7",
+    "n": 7,
+    "k": 2,
+    "seed": 1,
+    "final_train_loss": 4.1994164234893105e-07,
+    "final_test_loss": 0.06964962184429169,
+    "final_train_acc": 1.0,
+    "final_test_acc": 1.0,
+    "best_test_acc": 1.0,
+    "steps_run": 3600,
+    "wall_time_s": 21.38028883934021,
+    "n_params": 199040,
+    "n_emb_freq_classes": 3,
+    "emb_key_power": 0.9999999999999996,
+    "n_freq_clusters": 3,
+    "cluster_sizes": {
+      "1": 301,
+      "3": 198,
+      "2": 13
+    },
+    "n_live_neurons": 512,
+    "preact_concentration_mean": 0.8021932981933164,
+    "slot_frequency_consistency": 0.958984375,
+    "post_alignment_mean": 0.07957719699553778,
+    "logit_composition_power": 0.7515633136194397,
+    "logit_composition_chance": 0.01749271137026239,
+    "attention": {
+      "mean_pattern_per_head": [
+        [
+          0.5201851725578308,
+          0.4798150062561035
+        ],
+        [
+          0.5414668321609497,
+          0.45853352546691895
+        ],
+        [
+          0.513355016708374,
+          0.48664575815200806
+        ],
+        [
+          0.5131716132164001,
+          0.48682859539985657
+        ]
+      ],
+      "std_pattern_per_head": [
+        [
+          0.024782709777355194,
+          0.024782799184322357
+        ],
+        [
+          0.055432505905628204,
+          0.0554325245320797
+        ],
+        [
+          0.01723359152674675,
+          0.017233582213521004
+        ],
+        [
+          0.024012284353375435,
+          0.024012308567762375
+        ]
+      ],
+      "max_abs_dev_from_uniform": 0.04146683216094971,
+      "mean_input_dependence": 0.030365288257598877
+    },
+    "acc_uniform_attn": 1.0,
+    "acc_attn_deleted": 0.0
+  },
+  {
+    "group": "C7",
+    "n": 7,
+    "k": 2,
+    "seed": 2,
+    "final_train_loss": 1.896511037102755e-07,
+    "final_test_loss": 7.557828212156892e-06,
+    "final_train_acc": 1.0,
+    "final_test_acc": 1.0,
+    "best_test_acc": 1.0,
+    "steps_run": 1000,
+    "wall_time_s": 3.1198863983154297,
+    "n_params": 199040,
+    "n_emb_freq_classes": 3,
+    "emb_key_power": 0.9999999999999997,
+    "n_freq_clusters": 2,
+    "cluster_sizes": {
+      "2": 270,
+      "1": 238,
+      "3": 4
+    },
+    "n_live_neurons": 512,
+    "preact_concentration_mean": 0.8822809589041991,
+    "slot_frequency_consistency": 0.95703125,
+    "post_alignment_mean": 0.11434001278788229,
+    "logit_composition_power": 0.908617276405452,
+    "logit_composition_chance": 0.01749271137026239,
+    "attention": {
+      "mean_pattern_per_head": [
+        [
+          0.5230748057365417,
+          0.47692587971687317
+        ],
+        [
+          0.5182896852493286,
+          0.4817101061344147
+        ],
+        [
+          0.5316131711006165,
+          0.4683872163295746
+        ],
+        [
+          0.5172852873802185,
+          0.48271510004997253
+        ]
+      ],
+      "std_pattern_per_head": [
+        [
+          0.03252071887254715,
+          0.03252074494957924
+        ],
+        [
+          0.017664797604084015,
+          0.017664799466729164
+        ],
+        [
+          0.033596109598875046,
+          0.03359608352184296
+        ],
+        [
+          0.021616287529468536,
+          0.021616250276565552
+        ]
+      ],
+      "max_abs_dev_from_uniform": 0.031613171100616455,
+      "mean_input_dependence": 0.026349473744630814
+    },
+    "acc_uniform_attn": 1.0,
+    "acc_attn_deleted": 0.0
+  }
+]

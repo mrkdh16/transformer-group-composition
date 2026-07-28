@@ -1,0 +1,4 @@
+C5xC5 lr=1     nan=False final_loss=3.0900 min=0.3073 train_acc=7.12% test_acc=4.77% max_jump=+3.7801
+C5xC5 lr=0.3   nan=False final_loss=3.2130 min=3.2130 train_acc=4.66% test_acc=1.25% max_jump=-0.0000
+C5xC5 lr=0.1   nan=False final_loss=3.2150 min=3.2150 train_acc=4.60% test_acc=1.66% max_jump=-0.0000
+C5xC5 lr=0.03  nan=False final_loss=3.2408 min=3.2408 train_acc=4.11% test_acc=3.55% max_jump=-0.0000

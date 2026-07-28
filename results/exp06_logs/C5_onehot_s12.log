@@ -1,0 +1,6 @@
+
+=== C5xC5 (n=25), k=3: 15625 tuples, 12500 train (80%) / 3125 test | pos=onehot d_model=28 d_mlp=112 seed=1 | abelian, 25 classes, order-blind ceiling 100.00% ===
+  step      0  train 3.2441/ 4.13%   test 3.2505/ 3.49%   (  0.4s)
+  step   5000  train 3.2168/ 4.19%   test 3.2661/ 3.23%   ( 82.6s)
+  step  10000  train 3.2139/ 4.73%   test 3.2664/ 1.06%   (164.3s)
+  step  15000  train 3.2136/ 4.73%   test 3.2662/ 1.02%   (246.8s)

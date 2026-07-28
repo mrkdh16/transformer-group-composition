@@ -1,0 +1,37 @@
+
+=== A5 (n=60), k=3: 108000 tuples, 86400 train (80%) / 21600 test | pos=none d_model=60 d_mlp=240 seed=0 | non-abelian, 5 classes, order-blind ceiling 54.17% ===
+Traceback (most recent call last):
+  File [35m"/mnt/xdata/mark/transformer-group-composition/experiments/exp06_nonabelian.py"[0m, line [35m233[0m, in [35m<module>[0m
+    [31mmain[0m[1;31m()[0m
+    [31m~~~~[0m[1;31m^^[0m
+  File [35m"/mnt/xdata/mark/transformer-group-composition/experiments/exp06_nonabelian.py"[0m, line [35m227[0m, in [35mmain[0m
+    [31mrun_one[0m[1;31m(args.group, args.k, pos, seed, args, outpath, runs, d_mlp=d_mlp)[0m
+    [31m~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/mnt/xdata/mark/transformer-group-composition/experiments/exp06_nonabelian.py"[0m, line [35m146[0m, in [35mrun_one[0m
+    model, hist, final = [31mtrain[0m[1;31m(data, mcfg, tcfg, device=args.device, verbose=True)[0m
+                         [31m~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/mnt/xdata/mark/transformer-group-composition/src/tgc/train.py"[0m, line [35m95[0m, in [35mtrain[0m
+    model = OneLayerTransformer(model_cfg).to(device)
+  File [35m"/mnt/xdata/mark/transformer-group-composition/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py"[0m, line [35m1383[0m, in [35mto[0m
+    return [31mself._apply[0m[1;31m(convert)[0m
+           [31m~~~~~~~~~~~[0m[1;31m^^^^^^^^^[0m
+  File [35m"/mnt/xdata/mark/transformer-group-composition/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py"[0m, line [35m933[0m, in [35m_apply[0m
+    [31mmodule._apply[0m[1;31m(fn)[0m
+    [31m~~~~~~~~~~~~~[0m[1;31m^^^^[0m
+  File [35m"/mnt/xdata/mark/transformer-group-composition/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py"[0m, line [35m964[0m, in [35m_apply[0m
+    param_applied = fn(param)
+  File [35m"/mnt/xdata/mark/transformer-group-composition/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py"[0m, line [35m1369[0m, in [35mconvert[0m
+    return [31mt.to[0m[1;31m([0m
+           [31m~~~~[0m[1;31m^[0m
+        [1;31mdevice,[0m
+        [1;31m^^^^^^^[0m
+        [1;31mdtype if t.is_floating_point() or t.is_complex() else None,[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+        [1;31mnon_blocking,[0m
+        [1;31m^^^^^^^^^^^^^[0m
+    [1;31m)[0m
+    [1;31m^[0m
+[1;35mtorch.AcceleratorError[0m: [35mCUDA error: invalid device ordinal
+GPU device may be out of range, do you have enough GPUs?
+For more detailed error information, run with CUDA_LOG_FILE=stderr
+[0m

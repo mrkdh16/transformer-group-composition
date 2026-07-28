@@ -1,0 +1,18 @@
+
+=== D5 (n=10), k=3: 1000 tuples, 800 train (80%) / 200 test | pos=onehot d_model=13 d_mlp=52 seed=0 | non-abelian, 4 classes, order-blind ceiling 70.00% ===
+  step      0  train 2.3584/10.25%   test 2.3720/ 9.00%   (  0.3s)
+  step   2000  train 2.2191/16.88%   test 2.5498/ 2.50%   (  8.8s)
+  step   4000  train nan/10.00%   test nan/10.00%   ( 16.9s)
+  step   6000  train nan/10.00%   test nan/10.00%   ( 25.2s)
+  step   8000  train nan/10.00%   test nan/10.00%   ( 33.2s)
+  step  10000  train nan/10.00%   test nan/10.00%   ( 42.1s)
+  step  12000  train nan/10.00%   test nan/10.00%   ( 50.7s)
+  step  14000  train nan/10.00%   test nan/10.00%   ( 58.2s)
+  step  16000  train nan/10.00%   test nan/10.00%   ( 66.6s)
+  step  18000  train nan/10.00%   test nan/10.00%   ( 75.1s)
+  step  20000  train nan/10.00%   test nan/10.00%   ( 83.3s)
+  step  22000  train nan/10.00%   test nan/10.00%   ( 91.7s)
+  step  24000  train nan/10.00%   test nan/10.00%   (100.1s)
+  step  26000  train nan/10.00%   test nan/10.00%   (108.5s)
+  step  28000  train nan/10.00%   test nan/10.00%   (117.0s)
+  step  30000  train nan/10.00%   test nan/10.00%   (125.6s)

@@ -1,0 +1,80 @@
+[
+  {
+    "group": "C59",
+    "n": 59,
+    "k": 2,
+    "n_heads": 1,
+    "seed": 0,
+    "model_cfg": {
+      "n": 59,
+      "k": 2,
+      "d_model": 59,
+      "n_heads": 1,
+      "d_mlp": 236,
+      "act": "relu",
+      "use_layernorm": false,
+      "causal": false,
+      "init_scale": 0.05,
+      "no_embed": true
+    },
+    "train_cfg": {
+      "steps": 100000,
+      "lr": 1.0,
+      "weight_decay": 0.0,
+      "betas": [
+        0.9,
+        0.98
+      ],
+      "batch_size": null,
+      "loss": "ce",
+      "lr_schedule": "constant",
+      "warmup_steps": 0,
+      "min_lr_frac": 0.01,
+      "eval_every": 5000,
+      "seed": 0,
+      "stop_at_test_acc": null,
+      "stop_patience_evals": 3,
+      "optimizer": "sgd"
+    },
+    "final_train_loss": 1.3628808119392488e-05,
+    "final_test_loss": 0.31199905276298523,
+    "final_train_acc": 1.0,
+    "final_test_acc": 0.9396551724137931,
+    "best_test_acc": 0.9396551724137931,
+    "steps_run": 100000,
+    "wall_time_s": 434.2106671333313,
+    "n_params": 42067,
+    "n_freq_clusters": 4,
+    "cluster_sizes": {
+      "18": 111,
+      "1": 80,
+      "17": 38,
+      "23": 5,
+      "2": 2
+    },
+    "n_live_neurons": 236,
+    "preact_concentration_mean": 0.8254926265644601,
+    "slot_frequency_consistency": 0.9872881355932204,
+    "post_alignment_mean": 0.07886085145681901,
+    "logit_composition_power": 0.8408450640670352,
+    "logit_composition_chance": 0.0002824047249231908,
+    "attention": {
+      "mean_pattern_per_head": [
+        [
+          0.5001174807548523,
+          0.4998825490474701
+        ]
+      ],
+      "std_pattern_per_head": [
+        [
+          0.00011772553261835128,
+          0.00011772644938901067
+        ]
+      ],
+      "max_abs_dev_from_uniform": 0.00011748075485229492,
+      "mean_input_dependence": 0.00011772599100368097
+    },
+    "acc_uniform_attn": 0.9396551724137931,
+    "acc_attn_deleted": 0.0
+  }
+]
